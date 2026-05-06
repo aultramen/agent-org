@@ -1,0 +1,17 @@
+# Ignore secrets, runtime state, caches, and local machine data
+.env
+.env.*
+*.pem
+*.key
+*.log
+__pycache__/
+.cache/
+.hermes/
+wiki/
+state/
+*.sqlite
+*.db
+node_modules/
+dist/
+build/
+.DS_Store
