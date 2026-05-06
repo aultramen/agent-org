@@ -89,3 +89,6 @@ This repository is intentionally safe to publish:
 
 ## License
 MIT
+
+## Status
+Initial public release of the framework docs and templates.
